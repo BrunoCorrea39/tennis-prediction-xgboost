@@ -1,0 +1,7 @@
+data/*
+!data/matches_data_dictionary.txt
+!data/README.md
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+.venv/
